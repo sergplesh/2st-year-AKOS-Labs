@@ -1,0 +1,5 @@
+N 3
+WindowWidth 500
+WindowHeight 500
+BackgroundColor 0 0 255
+GridColor 255 255 0
